@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For You ❤️</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.container {
+  text-align: center;
+  color: white;
+  animation: fadeIn 1.2s ease;
+}
+
+button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  background: white;
+  color: #ff4d6d;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container" id="screen">
+  <h1>Hey Aditi... ❤️</h1>
+  <button onclick="next()">Tap here</button>
+</div>
+
+<script>
+let step = 0;
+
+function next() {
+  const screen = document.getElementById("screen");
+
+  if (step === 0) {
+    screen.innerHTML = "<h1>I wasn’t really planning to say all this…</h1><button onclick='next()'>Next</button>";
+  }
+
+  else if (step === 1) {
+    screen.innerHTML = "<h1>But something about you feels different</h1><button onclick='next()'>Next</button>";
+  }
+
+  else if (step === 2) {
+    screen.innerHTML = "<h1>It’s calm… real… not forced</h1><button onclick='next()'>Next</button>";
+  }
+
+  else if (step === 3) {
+    screen.innerHTML = "<h1>And I genuinely enjoy talking to you</h1><button onclick='next()'>Next</button>";
+  }
+
+  else if (step === 4) {
+    screen.innerHTML = "<h1>I don’t want to rush anything…</h1><button onclick='next()'>Next</button>";
+  }
+
+  else if (step === 5) {
+    screen.innerHTML = "<h1>You matter to me 🙂</h1>";
+  }
+
+  step++;
+}
+</script>
+
+</body>
+</html>
